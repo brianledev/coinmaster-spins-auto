@@ -1,21 +1,8 @@
 {
-  "updated": "December 14, 2026",
+  "updated": "December 15, 2026",
   "days": {
+    "December 15, 2026": [],
     "December 14, 2026": [],
-    "December 13, 2026": [],
-    "December 12, 2026": [
-      {
-        "reward": "Coin Master Free Spins",
-        "url": "https://coinmaster.onelink.me/2792196939?af_xp=social&pid=Reward%20link&deep_link_value=coinmaster%3A%2F%2F&deep_link_sub1=promotions&af_dp=coinmaster%3A%2F%2Fpromotions&af_force_deeplink=true&c=pe_FCBLCiCzD_20261213&af_web_dp=https%3A%2F%2Frewards.coinmaster.com%2Frewards%2Fplayonmobile.png&af_adset=FCB&af_ad="
-      },
-      {
-        "reward": "Coin Master Free Spins",
-        "url": "https://coinmaster.onelink.me/2792196939?af_xp=social&pid=Reward%20link&deep_link_value=coinmaster%3A%2F%2F&deep_link_sub1=promotions&af_dp=coinmaster%3A%2F%2Fpromotions&af_force_deeplink=true&c=pe_CHATBSFAhXL_20261213&af_web_dp=https%3A%2F%2Frewards.coinmaster.com%2Frewards%2Fplayonmobile.png&af_adset=CHATB&af_ad="
-      },
-      {
-        "reward": "Coin Master Free Spins",
-        "url": "https://coinmaster.onelink.me/2792196939?af_xp=social&pid=Reward%20link&deep_link_value=coinmaster%3A%2F%2F&deep_link_sub1=promotions&af_dp=coinmaster%3A%2F%2Fpromotions&af_force_deeplink=true&c=pe_HELPfAnWCn_20261208&af_web_dp=https%3A%2F%2Frewards.coinmaster.com%2Frewards%2Fplayonmobile.png&af_adset=no_source&af_ad="
-      }
-    ]
+    "December 13, 2026": []
   }
 }

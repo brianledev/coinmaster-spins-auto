@@ -1,8 +1,13 @@
 {
-  "updated": "January 01, 2027",
+  "updated": "January 02, 2027",
   "days": {
+    "January 02, 2027": [],
     "January 01, 2027": [],
-    "December 31, 2026": [],
-    "December 30, 2026": []
+    "December 31, 2026": [
+      {
+        "reward": "Coin Master Free Spins",
+        "url": "https://rewards.coinmaster.com/rewards/playonmobile.png?af_xp=social&af_dp=coinmaster%3A%2F%2Fpromotions&af_adset=EMAIL&deep_link_sub1=promotions&deep_link_value=coinmaster%3A%2F%2F&c=pe_EMAILQlBrHm_20261231&pid=Reward%20link&af_ad=coinmaster-daily.com&af_force_deeplink=true"
+      }
+    ]
   }
 }
